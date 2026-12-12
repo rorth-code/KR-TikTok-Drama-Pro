@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0.1",
+  "release_date": "2026-12-12",
+  "download_url": "https://github.com/username/KR-TikTok-Drama-Pro/releases/download/v1.0.0.1/KR_TikTok_Drama_Pro.exe",
+  "changelog": [
+    "Initial release of KR TikTok Drama Pro",
+    "Supports TikTok Short Drama & @Profile 2-panel split view",
+    "Includes 3D animated backgrounds & custom 3D parallax images",
+    "In-app GitHub auto-update support"
+  ]
+}
